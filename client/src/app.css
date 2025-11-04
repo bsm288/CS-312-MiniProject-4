@@ -1,0 +1,14 @@
+:root { font-family: system-ui, sans-serif; line-height: 1.5 }
+.container { max-width: 900px; margin: 2rem auto; padding: 0 1rem }
+.topbar { display:flex; align-items:center; justify-content:space-between; margin-bottom:1rem }
+nav button { margin-left:.5rem }
+.card { padding:1rem; border:1px solid #e5e7eb; border-radius:12px; box-shadow: 0 1px 2px rgba(0,0,0,.04); margin-bottom:1rem }
+.list .card { margin-bottom:1rem }
+.form label { display:block; font-weight:600; margin-top:.5rem }
+.form input, .form textarea { width:100%; padding:.5rem; border:1px solid #d1d5db; border-radius:8px }
+.actions { display:flex; gap:.5rem; margin-top:.75rem }
+.meta { color:#6b7280; font-size:.9rem }
+.muted { color:#6b7280 }
+.auth { max-width: 420px; margin: 0 auto }
+.error { color: #b91c1c }
+.welcome { margin-left:.5rem }
